@@ -1,0 +1,6 @@
+@ResumeMatchAI.Api_HostAddress = http://localhost:5271
+
+GET {{ResumeMatchAI.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
